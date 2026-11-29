@@ -1,0 +1,17 @@
+[package]
+name = "mems_plotter"
+version = "0.1.0"
+edition = "2024"
+description = "Real-time 3-IMU (IAM-20680, BMI330, LSM6DSV) serial plotter with Allan deviation and PSD analysis in Rust/egui"
+
+[dependencies]
+eframe = { version = "0.37", default-features = false, features = [
+    "accesskit",
+    "default_fonts",
+    "glow",
+    "wayland",
+    "x11",
+] }
+egui_plot = "0.38"
+serialport = "4"
+rustfft = "6"
